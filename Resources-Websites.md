@@ -21,8 +21,8 @@ UNISDR, the UNITED NATIONS OFFICE FOR DISASTER RISK REDUCTION is the host and ma
 
 ## Government of Nepal
 ### Nepal Centre for Disaster Management
-[Nepal Centre for Disaster Management](www.ncdm.org.np) -- Head Office at Pulchowk, Lalitpur, Nepal opposite the UN Building
+[Nepal Centre for Disaster Management](http://www.ncdm.org.np) -- Head Office at Pulchowk, Lalitpur, Nepal opposite the UN Building
 ### Nepal Disaster Risk Reduction Portal
-[Nepal Disaster Risk Reduction Portal](drrportal.gov.np/) Official Portal for Nepal Disaster Risk Reduction-Earthquake 2015 info, Relief Material.
+[Nepal Disaster Risk Reduction Portal](http://drrportal.gov.np/) Official Portal for Nepal Disaster Risk Reduction-Earthquake 2015 info, Relief Material.
 Updated data entered by Nepal Police and government offices. Not much data.
 
