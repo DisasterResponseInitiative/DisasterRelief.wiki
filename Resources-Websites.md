@@ -11,4 +11,11 @@ Use username: _email@sushant.info.np_ and password: _wearehumans_ for a demo.
 ### OpenStreetMap
 [Humanitarian OpenStreetMap](http://www.openstreetmap.org)
 OpenStreetMap is a map of the world, created by people like you and free to use under an open license.
+#### Humanitarian OpenStreetMap Team
+[Humanitarian OpenStreetMap Team](https://www.hotosm.org/) (HOT) applies the principles of open source and open data sharing for humanitarian response and economic development.
 
+
+### The Disaster Information Management System(DesInventar methodology) 
+Not updated after 2014
+[DesInventar  Website](http://www.desinventar.net/index_www.html)
+UNISDR, the UNITED NATIONS OFFICE FOR DISASTER RISK REDUCTION is the host and main sponsor of the development and world-wide dissemination of DesInventar, especially in Asia, Africa and Oceania.
