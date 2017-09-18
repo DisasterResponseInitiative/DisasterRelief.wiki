@@ -9,7 +9,7 @@ Use username: _email@sushant.info.np_ and password: _wearehumans_ for a demo.
 
 ## Disaster Maps
 ### OpenStreetMap
-[Humanitarian OpenStreetMap](http://www.openstreetmap.org)
+[OpenStreetMap](http://www.openstreetmap.org)
 OpenStreetMap is a map of the world, created by people like you and free to use under an open license.
 #### Humanitarian OpenStreetMap Team
 [Humanitarian OpenStreetMap Team](https://www.hotosm.org/) (HOT) applies the principles of open source and open data sharing for humanitarian response and economic development.
