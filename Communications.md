@@ -1,6 +1,6 @@
 # Communication
 ## Uttam Pudasaini - Nepal Flying Labs, NAXA
-## Sep 19,2017 - Meeting at ICTC - 9841011126
+### Sep 19,2017 - Meeting at ICTC - 9841011126
 
 ## Sanjeeb Pandey Sir - ICTC
 ### September 14, 2017 - Meeting Done 
