@@ -1,4 +1,7 @@
 # Communication
+## Uttam Pudasaini - Nepal Flying Labs, NAXA
+## Sep 19,2017 - Meeting at ICTC - 9841011126
+
 ## Sanjeeb Pandey Sir - ICTC
 ### September 14, 2017 - Meeting Done 
 
@@ -11,3 +14,4 @@
 
 ## Subodh Sir - Tri Chandra, 984112664
 ### September 17, 2017 - Contacted. Will collaborate after Dashain. 
+
